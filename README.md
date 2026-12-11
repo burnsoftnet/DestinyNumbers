@@ -20,6 +20,10 @@ Even then, its always fun to see if it matches up with your personality or someo
 
 ## Release Log:
 
+### Version 1.7.4
+* Updated for iOS17
+* Converted Code from Objective-C to Swift
+
 ### Version 1.6.3
  - Updated for iOS 13
 
